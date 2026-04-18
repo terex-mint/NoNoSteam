@@ -2,7 +2,7 @@
 
 **Version:** 1.1.0  
 **Author:** Terex_mint  
-**License:** [Proprietary](./LICENSE) - all rights reserved
+**License:** [Proprietary](./LICENSE (EN)) - all rights reserved
 
 ---
 
@@ -143,4 +143,4 @@ If you found the plugin useful, you can support the author with a donation:
 
 Copyright © 2026 Terex_mint. All rights reserved.  
 Use, copying and distribution without written permission from the author is prohibited.  
-See [LICENSE](./LICENSE) for details.
+See [LICENSE](./LICENSE (EN)) for details.
